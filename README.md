@@ -1,70 +1,101 @@
-# Getting Started with Create React App
+# 🎯 AI Resume Screening System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack intelligent resume shortlisting system built with **React.js**, **Spring Boot**, **MySQL**, and **Python ML Service**.
 
-## Available Scripts
+## 📋 Features
 
-In the project directory, you can run:
+- ✅ Upload and parse resumes (PDF/TXT)
+- ✅ AI-powered skill extraction
+- ✅ Automatic experience and education detection
+- ✅ Create and manage job descriptions
+- ✅ Calculate matching scores using TF-IDF and ML
+- ✅ Rank candidates from best to worst
+- ✅ Predict best job role for candidates
+- ✅ Beautiful React UI with real-time updates
 
-### `npm start`
+## 🛠️ Technology Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Frontend:** React.js, Axios, CSS3
+- **Backend:** Spring Boot 3.2.0, Java 17, Spring Data JPA
+- **ML Service:** Python Flask, scikit-learn, NLTK
+- **Database:** MySQL 8.0+
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📦 Prerequisites
 
-### `npm test`
+- Node.js (v16+)
+- Java JDK 17
+- Maven (v3.6+)
+- Python (v3.8+)
+- MySQL Server (v8.0+)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Quick Start
 
-### `npm run build`
+### 1. Database Setup
+```bash
+mysql -u root -p
+CREATE DATABASE resume_screening_db;
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 2. Backend (Spring Boot)
+```bash
+cd backend
+mvn clean install
+mvn spring-boot:run
+```
+Runs on **http://localhost:8080**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 3. ML Service (Python)
+```bash
+cd ml-service
+python -m venv venv
+venv\Scripts\activate  # Windows
+pip install -r requirements.txt
+python app.py
+```
+Runs on **http://localhost:5000**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 4. Frontend (React)
+```bash
+npm install
+npm start
+```
+Runs on **http://localhost:3000**
 
-### `npm run eject`
+## 🎮 How to Use
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Create Job** → Enter job details and requirements
+2. **Upload Resume** → Upload candidate resumes (PDF/TXT)
+3. **View Rankings** → Select job and see ranked candidates!
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🗄️ API Endpoints
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**Candidates:** `/api/candidates/*`  
+**Jobs:** `/api/jobs/*`  
+**Scoring:** `/api/scoring/*`  
+**ML Service:** `/api/analyze-resume`, `/api/match-resume`, `/api/predict-role`
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+├── backend/          # Spring Boot backend
+├── ml-service/       # Python ML service
+├── src/              # React frontend
+│   ├── components/   # UI components
+│   └── services/     # API services
+├── uploads/          # Resume storage
+└── README.md
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🐛 Troubleshooting
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **Backend:** Check MySQL is running, verify credentials in `application.properties`
+- **ML Service:** Install requirements, download NLTK data
+- **Frontend:** Ensure backend and ML service are running
 
-### Code Splitting
+## 🎓 Project Info
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Full-stack AI application for recruitment demonstrating React, Spring Boot, MySQL, and ML integration.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Created for college project | 2026**

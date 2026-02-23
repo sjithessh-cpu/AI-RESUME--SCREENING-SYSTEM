@@ -1,0 +1,65 @@
+JOHN DOE
+Email: john.doe@example.com
+Phone: +1-555-0123
+LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Full Stack Developer with 5 years of experience in building scalable web applications.
+Proficient in Java, Spring Boot, React, and MySQL. Strong background in machine learning and data analysis.
+
+TECHNICAL SKILLS
+Programming Languages: Java, Python, JavaScript, SQL
+Frameworks: Spring Boot, React, Angular, Django, Flask
+Databases: MySQL, PostgreSQL, MongoDB
+Cloud & DevOps: AWS, Docker, Kubernetes, Git, Jenkins
+ML/AI: TensorFlow, scikit-learn, NLTK, Pandas, NumPy
+Tools: Maven, npm, REST API, Microservices, Agile, Scrum
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | 2021 - Present
+• Developed and maintained RESTful APIs using Spring Boot and Java 17
+• Built responsive web applications using React.js and modern JavaScript
+• Implemented machine learning models for predictive analytics
+• Worked with MySQL and PostgreSQL databases for data management
+• Collaborated with cross-functional teams using Agile methodology
+• Deployed applications on AWS using Docker and Kubernetes
+
+Full Stack Developer | WebDev Corp | 2019 - 2021
+• Created full-stack web applications using Java Spring Boot and React
+• Designed and optimized database schemas in MySQL
+• Developed RESTful web services and integrated third-party APIs
+• Participated in code reviews and implemented best practices
+• Experience with Git version control and CI/CD pipelines
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+State University | 2015 - 2019
+CGPA: 8.5/10
+
+CERTIFICATIONS
+• AWS Certified Developer - Associate
+• Oracle Certified Professional, Java SE Developer
+• Machine Learning Specialization - Coursera
+
+PROJECTS
+
+AI Resume Screening System
+• Built a full-stack application using React, Spring Boot, Python ML, and MySQL
+• Implemented TF-IDF and NLP techniques for resume analysis
+• Developed REST APIs for resume scoring and ranking
+• Technologies: Spring Boot, React.js, Flask, scikit-learn, MySQL
+
+E-commerce Platform
+• Developed a scalable e-commerce application with 10,000+ users
+• Implemented payment gateway integration and order management
+• Technologies: Java, Spring Boot, React, MySQL, AWS
+
+ACHIEVEMENTS
+• Improved application performance by 40% through database optimization
+• Led a team of 4 developers in successful project delivery
+• Contributed to open-source projects on GitHub
+
+LANGUAGES
+English (Fluent), Spanish (Intermediate)

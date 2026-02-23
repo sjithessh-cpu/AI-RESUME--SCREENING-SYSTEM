@@ -11,6 +11,23 @@
 # production
 /build
 
+# backend
+/backend/target
+/backend/uploads
+
+# python
+/ml-service/.venv
+/ml-service/temp_uploads
+/ml-service/__pycache__
+*.pyc
+__pycache__/
+
+# uploads
+/uploads
+
+# vscode
+/.vscode
+
 # misc
 .DS_Store
 .env.local

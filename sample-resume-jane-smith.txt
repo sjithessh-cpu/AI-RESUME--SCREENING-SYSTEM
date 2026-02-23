@@ -1,0 +1,34 @@
+JANE SMITH
+Email: jane.smith@email.com
+Phone: +1-555-9876
+
+SUMMARY
+Data Scientist with 3 years of experience in machine learning and data analysis.
+Skilled in Python, TensorFlow, and statistical modeling.
+
+SKILLS
+Languages: Python, R, SQL
+ML/AI: Machine Learning, Deep Learning, NLP, TensorFlow, PyTorch, scikit-learn
+Data: Pandas, NumPy, Matplotlib, Tableau
+Databases: MySQL, PostgreSQL
+Tools: Jupyter, Git, Docker
+
+EXPERIENCE
+
+Data Scientist | DataCorp | 2021 - Present
+• Developed machine learning models for customer segmentation
+• Performed data analysis and visualization using Python and Tableau
+• Built NLP models for sentiment analysis
+• 3 years of experience in data science projects
+
+Junior Data Analyst | Analytics Inc | 2020 - 2021
+• Analyzed large datasets using SQL and Python
+• Created dashboards and reports in Tableau
+• Assisted in machine learning model development
+
+EDUCATION
+Master of Science in Data Science
+Tech University | 2018 - 2020
+
+Bachelor in Computer Science
+State College | 2014 - 2018
